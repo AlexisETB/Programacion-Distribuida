@@ -9,12 +9,30 @@ _archivo/
 materials/
 bibliography/
 
-# Generados e IDE
-build/
+# Generados y cachés de Gradle/Java
+**/build/
 .gradle/
 .kotlin/
+
+# Archivos de IDE y sistema
 .idea/
 *.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporales y registros
+*.log
+*.tmp
+*.swp
+
+# Descargas y ejecutables locales de Consul/proxies
+/code/consul server/consul
+/code/consul server/caddy_linux_amd64
+/code/consul server/traefik_*/traefik
+/code/consul server/traefik_*.tar.gz
 
 # Secretos
 .env
+.env.*
+!.env.example
